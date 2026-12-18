@@ -1,9 +1,10 @@
 CACHE MANIFEST
-# ps4-jb 9.00-14.04 (rev 26)
+# ps4-jb 9.00-14.04 (rev 27) khaled
 
 ./
 src/main.js?v=ghb19
 index.html
+../khaled_cropped.jpg
 js/chain_afunix.js
 js/core.js
 js/int64.js
