@@ -270,7 +270,7 @@ window.jailbreakSuccess = function () {
 };
 </script>
 <script>try{document.title='PS4 9.00-14.04 Jailbreak';}catch(e){}</script>
-<div class="wrap">
+<div id="khaledHead" style="text-align:center;padding:1.2rem 25rem 0 2rem"><img src="../khaled_cropped.jpg" alt="المعلم خالد البهبيتي" style="width:140px;height:140px;object-fit:cover;object-position:center 20%;border-radius:50%;border:5px solid #ffe566"><div style="font-size:2.4rem;font-weight:900;color:#fff;margin-top:.4rem">المعلم خالد البهبيتي</div><div id="khaledCount" dir="rtl" style="font-size:1.35rem;font-weight:800;color:#ffe566;margin-top:.4rem">التهكير هيشتغل أوتوماتيك على GoldHEN بعد 3 ثواني... اختار Nex لو عايزه</div><button id="khaledNex" type="button" style="margin-top:.7rem;padding:.8rem 2.2rem;font-size:1.25rem;font-weight:900;color:#fff;background:#0b2f8f;border:3px solid #ffe566;border-radius:16px;cursor:pointer">تشغيل nexHEN</button></div><script>(function(){var n=3,stopped=false;function el(id){return document.getElementById(id);}function txt(t){var c=el('khaledCount');if(c)c.textContent=t;}function hideStart(){var r=el('run');if(r)r.style.display='none';var s=el('sub');if(s)s.style.display='none';}function go(){hideStart();var r=el('run');if(r&&!r.disabled)r.click();}var iv=setInterval(function(){hideStart();if(stopped)return;var r=el('run');if(r&&r.disabled){clearInterval(iv);txt('التعديل شغال بالفعل في الجلسة دي');return;}n--;if(n>0){txt('التهكير هيشتغل أوتوماتيك على GoldHEN بعد '+n+' ثواني... اختار Nex لو عايزه');}else{clearInterval(iv);txt('جاري تشغيل GoldHEN أوتوماتيك...');go();}},1000);var x=el('khaledNex');if(x)x.onclick=function(){if(stopped)return;stopped=true;clearInterval(iv);txt('تم اختيار nexHEN - جاري بدء التعديل أوتوماتيك، وحمّل nexHEN كبايلود بعد التعديل');setTimeout(go,600);};document.addEventListener('DOMContentLoaded',hideStart);})();</script><div class="wrap">
   <div class="ver-pill" id="appVer">9.00-14.04</div>
 
   <div id="splash" aria-hidden="false">
@@ -290,7 +290,7 @@ window.jailbreakSuccess = function () {
           </div>
         </div>
         <div class="startrow">
-          <button id="run" type="button">Start</button>
+          <button id="run" type="button" style="display:none">Start</button>
         </div>
         <p id="sub" aria-live="polite">Press Start when ready</p>
       </section>
